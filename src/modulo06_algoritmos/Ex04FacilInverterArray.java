@@ -6,11 +6,14 @@ import java.util.Scanner;
 public class Ex04FacilInverterArray {
     public static void inverterArray(int[] numeros){
         for(int i = 0; i < numeros.length; i++){
-            numeros[i] = numeros[numeros.length - 1 - i];
-
             int temp = numeros[i];
-            numeros[i] = numeros[i + 1];
-            numeros[i + 1] = temp;
+            numeros[i] = numeros[numeros.length - 1 - i];
+            numeros[numeros.length - 1 - i]; = temp;
+
+            if(i == numeros.length / 2){
+                break;
+            }
+
         }
     }
 
