@@ -5,10 +5,19 @@ import java.util.Scanner;
 public class Ex05MedioFrequencia {
     public static int elementoMaisFrequente(int[] numeros){
         int numeroMaisEncontrado = -1;
+        int maiorQuantidadeEncontrada = 0;
 
-        for(int i = 0; i < numeros.length - 1; i++){
-            for(int j = 0; j < numeros.length - 1 - i; j++){
+        for(int i = 0; i < numeros.length; i++){
+            int contador = 0;
+            for(int j = 0; j < numeros.length; j++){
+                if(numeros[i] == numeros[j]){
+                    contador++;
+                }
+            }
 
+            if(contador > maiorQuantidadeEncontrada){
+                numeroMaisEncontrado = numeros[i];
+                maiorQuantidadeEncontrada = contador;
             }
         }
 
@@ -28,7 +37,17 @@ public class Ex05MedioFrequencia {
             numeros[i] = numero;
         }
 
-        System.out.println(elementoMaisFrequente(numeros));
+        int campeao = elementoMaisFrequente(numeros);
+        int contador = 0;
+        for(int i = 0; i < numeros.length; i++){
+            if(numeros[i] == campeao){
+                contador++;
+            }
+        }
+
+        System.out.println("----- ----- ----- ----- -----");
+        System.out.println("O número mais frequente é: " + campeao);
+        System.out.println(campeao + " teve " + contador + " ocorrências");
         scanner.close();
     }
 }
