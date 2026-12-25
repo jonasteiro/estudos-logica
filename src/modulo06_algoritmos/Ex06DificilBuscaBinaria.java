@@ -18,7 +18,7 @@ public class Ex06DificilBuscaBinaria {
             System.out.print("Informe o " + (i + 1) + "º número: ");
             int numero = scanner.nextInt();
             numeros[i] = numero;
-
+            // Só para contar na sequência diária
         }
 
         scanner.close();
