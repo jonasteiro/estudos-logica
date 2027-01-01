@@ -5,9 +5,13 @@ import java.util.Scanner;
 
 public class Ex01FacilRotacionarDireita {
     public static void rotacionarDireita(int[] numeros){
-        for(int i = 0; i < ){
+        int ultimoElementoDoArray = numeros[numeros.length - 1];
 
+        for(int i = numeros.length - 1; i > 0; i--){
+            numeros[i] = numeros[i - 1];
         }
+
+        numeros[0] = ultimoElementoDoArray;
     }
 
     public static void main(String[] args){
